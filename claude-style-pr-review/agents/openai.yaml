@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude-style PR Review"
+  short_description: "Review PRs with Codex-native tools."
+  default_prompt: "Use $claude-style-pr-review to inspect this PR, find actionable issues, and verify risk."

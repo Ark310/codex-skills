@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude-style Feature Dev"
+  short_description: "Plan and build features like Claude Code."
+  default_prompt: "Use $claude-style-feature-dev to plan, implement, review, and verify this feature."

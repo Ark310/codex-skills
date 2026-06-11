@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Setup Orchestrator"
+  short_description: "Route Codex tools, skills, and agents."
+  default_prompt: "Use $codex-setup-orchestrator to choose the right Codex workflow, plugin, and agent strategy."

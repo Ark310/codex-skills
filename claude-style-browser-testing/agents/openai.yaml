@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude-style Browser Testing"
+  short_description: "Verify UI with browser-style checks."
+  default_prompt: "Use $claude-style-browser-testing to verify this UI in browser-like flows and viewports."

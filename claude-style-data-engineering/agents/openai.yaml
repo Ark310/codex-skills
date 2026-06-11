@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude-style Data Engineering"
+  short_description: "Guide Airflow, dbt, SQL, and lineage work."
+  default_prompt: "Use $claude-style-data-engineering to analyze and verify this data engineering task."
