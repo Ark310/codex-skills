@@ -1,0 +1,17 @@
+# Python (validator runs)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local / secrets
+.env
+.env.*
+*.log
+dist/
+build/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
