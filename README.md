@@ -9,11 +9,29 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Codex](https://img.shields.io/badge/Built%20with-Codex-412991?logo=openai)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 I use Claude Code and OpenAI Codex side by side. Claude Code had a mature setup: plugins such as feature-dev, pr-review-toolkit, playwright and data-engineering, plus habits like brainstorm-then-plan, parallel agents and verify-before-done. Codex had none of that. The goal was for Codex to work *like* that setup, using **official OpenAI-curated plugins only** and no copied third-party plugin code.
 
 So these are **workflow-compatible rewrites**, not ports. Each skill describes the *process* (when to explore, when to ask, when to fan out to agents, how to report) and delegates the actual capability to official Codex plugins (`superpowers`, `github`, `coderabbit`, `codex-security`, `build-web-data-visualization`) or to repo-native tooling.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+Claude Code had a mature workflow setup and Codex had none. The goal was for Codex to work the same way using only official OpenAI-curated plugins, with no copied third-party code.
+
+## 📈 Impact
+
+- Gives Codex the same brainstorm → plan → verify workflow shape, so switching between the two agents doesn't change how work gets done.
+- Workflow-compatible rewrites that delegate capability to official plugins instead of porting code.
+- 5 of 5 skills pass the official validator.
+
+`5/5 skills validated` · `~25 minutes to build`
+<!-- showcase:why-impact:end -->
 
 ## Skills
 
@@ -77,6 +95,14 @@ python ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py claude-st
 ## License
 
 MIT, see [LICENSE](LICENSE). Plugin and skill names referenced here (superpowers, CodeRabbit, Codex Security and others) belong to their respective owners. None of their code is included.
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Knowledge Base Assistant](https://github.com/Ark310/knowledge-base-assistant) · [BLNS: Sanctions Screening RAG](https://github.com/Ark310/blns-sanctions-screening-rag) · [Local LLM Setup](https://github.com/Ark310/local-llm-setup)
+<!-- showcase:footer:end -->
 
 ## Author
 
